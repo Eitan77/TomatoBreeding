@@ -90,8 +90,8 @@ The Phase 1 report described 5,109 matched Brix measurements across eight benchm
 
 ## Code and methodology
 
-- [Phase 5 calibration and data audit report](research/brix_phase5/RESULTS.md)
-- [Phase 6 environment-aware prediction report](research/brix_phase6/RESULTS.md)
+- Phase 5: [audit](research/brix_phase5/audit.py), [negative controls](research/brix_phase5/controls.py), [report](research/brix_phase5/RESULTS.md)
+- Phase 6: [data loader](research/brix_phase6/load.py), [environment models](research/brix_phase6/run.py), [founder models](research/brix_phase6/founder.py), [fruit mass audit](research/brix_phase6/weight.py), [report](research/brix_phase6/RESULTS.md)
 
 - [Paired-parent genomic prediction experiment](research/brix_phase3/paired.py)
 - [Paired-parent results and reproduction instructions](research/brix_phase3/RESULTS.md)
