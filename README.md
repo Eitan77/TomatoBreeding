@@ -77,6 +77,12 @@ In 210 paired lines, the higher-salinity trial was associated with +1.94° Brix 
 
 [Phase 6 environment-aware results](research/brix_phase6/RESULTS.md)
 
+## Phases 8–13 — Virtual breeding and genetic complementarity
+
+Screened 634,501 possible parental pairs and simulated 196,608 F2 genotype draws across two experiments. Among eight shortlisted families, p-460-1 × p-850-1 had the strongest median upper-tail additive score after excluding both parental genetic groups. These are unvalidated screening scores, not offspring Brix forecasts. Seed availability remains unconfirmed.
+
+[Research findings and limitations](research/brix_phase8/RESULTS.md) · [Exact Mendelian stacking optimizer](research/brix_phase8/stack_design.py)
+
 ## Research design and current status
 
 - **Data:** public tomato genotype, phenotype, pedigree, linkage-map and functional-allele resources.
