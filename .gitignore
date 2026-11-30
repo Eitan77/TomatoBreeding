@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+clean/
+raw/
+reports/
+*.pkl
+*.parquet
+*.zip
+research/**/results/*predictions.tsv
+research/**/results/*verified.tsv
+research/**/results/shared_chr11_markers.tsv
