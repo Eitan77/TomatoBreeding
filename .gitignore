@@ -10,3 +10,11 @@ reports/
 research/**/results/*predictions.tsv
 research/**/results/*verified.tsv
 research/**/results/shared_chr11_markers.tsv
+
+# Phase 6 decoded accession-level inputs (keep local)
+research/brix_phase6/D06_MAGIC_RILs_Genotypes.tsv
+research/brix_phase6/Geno_ID.csv.tsv
+research/brix_phase6/Phenotype_per_Environment.xlsx__SSC.tsv
+research/brix_phase6/brix.tsv
+research/brix_phase6/fruit_weight.tsv
+*.log
